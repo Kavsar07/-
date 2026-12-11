@@ -1,0 +1,12 @@
+import GameCard from './GameCard';
+import './App.css';
+
+export default function App() {
+  return (
+    <div>
+      <GameCard title="Brawl Stars" emoji="🏆" rating="9.5" />
+      <GameCard title="Minecraft" emoji="⛏️" rating="9.8" />
+      <GameCard title="Roblox" emoji="🎮" rating="9.0" />
+    </div>
+  );
+}
